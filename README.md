@@ -1,5 +1,4 @@
 # Big-Data-Marcelo-Salas
-# Big Data Learning Journey 
 
 Este repositorio documenta mi aprendizaje en Big Data y programación aplicada a datos masivos.  
 Mi meta es dominar herramientas como PySpark, SQL distribuido, Hadoop y Power BI aplicado a datasets grandes.
